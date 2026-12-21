@@ -2,7 +2,7 @@
 
 # Arian Farnia
 
-**Computer Science Student &middot; Linux &middot; AI &middot; Problem Solver &amp; Builder**
+**Computer Science Student &middot; Linux &middot; AI &middot; Scientific ML &amp; Full-Stack Builder**
 
 [![Main Profile](https://img.shields.io/badge/GitHub-ArianFR-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ArianFR)
 [![Mirror Account](https://img.shields.io/badge/Mirror-farniaarian-475569?style=flat-square&logo=github&logoColor=white)](https://github.com/farniaarian)
@@ -14,7 +14,7 @@
 
 ---
 
-Computer Science student into Linux, AI, and building things from scratch. I enjoy taking a messy, real-world problem and turning it into simple, working software &mdash; whether that means a research tool, an automation bot, a web app, or a shell script.
+Computer Science student into Linux, AI, and building things from scratch. I focus on turning messy, real-world problems into simple, working software &mdash; spanning reproducible scientific machine learning, computational research workbenches, automation bots, web platforms, and quantitative tooling.
 
 ### Featured Research &amp; Scientific ML
 
