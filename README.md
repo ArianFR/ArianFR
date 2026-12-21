@@ -2,7 +2,7 @@
 
 # Arian Farnia
 
-**Scientific Machine Learning &middot; Computational Medicine & Cheminformatics &middot; Full-Stack Systems**
+**Computer Science Student &middot; Linux &middot; AI &middot; Problem Solver &amp; Builder**
 
 [![Main Profile](https://img.shields.io/badge/GitHub-ArianFR-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ArianFR)
 [![Mirror Account](https://img.shields.io/badge/Mirror-farniaarian-475569?style=flat-square&logo=github&logoColor=white)](https://github.com/farniaarian)
@@ -14,7 +14,7 @@
 
 ---
 
-I build reproducible scientific machine learning systems, computational research workbenches, and production web &amp; automation platforms &mdash; spanning medical ultrasound modeling, multi-target QSAR drug discovery, multi-agent AI pipelines, and quantitative trading tools.
+Computer Science student into Linux, AI, and building things from scratch. I enjoy taking a messy, real-world problem and turning it into simple, working software &mdash; whether that means a research tool, an automation bot, a web app, or a shell script.
 
 ### Featured Research &amp; Scientific ML
 
